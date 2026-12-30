@@ -1,0 +1,17 @@
+{
+  "name": "GZ Manager Jize Edition",
+  "version": "2.0.0",
+  "author": "Gandzar Subagja (KruzenLab)",
+  "syncWithWallpaperDefault": false,
+  "fallbackToDefault": true,
+  "icons": {
+    "ic_search": "icons/ic_search.png",
+    "ic_swap_pane": "icons/ic_swap_pane.png",
+    "ic_folder": "icons/ic_folder.png",
+    "ic_zip": "icons/ic_zip.png",
+    "ic_apk": "icons/ic_apk.png",
+    "ic_pdf": "icons/ic_pdf.png",
+    "ic_image_viewer": "icons/ic_image_viewer.png",
+    "ic_video_stabilizer": "icons/ic_video_stabilizer.png"
+  }
+}

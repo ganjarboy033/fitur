@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">GZ Manager</string>
+    <string name="app_subtitle">v2.0 - Jize Custom Skin</string>
+    <string name="dev_name">Gandzar Subagja (KruzenLab / DEV BAGJA)</string>
+    <string name="dev_repo">https://github.com/ganjarboy033</string>
+    <string name="license_status">Seumur Hidup (Jize Edition)</string>
+    <string name="sync_wallpaper_checkbox">Samakan dengan wallpaper</string>
+    <string name="open_with_title">Buka dengan…</string>
+    <string name="always_open_with">Selalu buka dengan</string>
+</resources>

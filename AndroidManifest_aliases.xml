@@ -1,0 +1,28 @@
+<!-- Tempel di dalam tag <application> pada AndroidManifest.xml -->
+<!-- Pastikan intent-filter MAIN & LAUNCHER dihapus dari .MainActivity asli -->
+
+<activity-alias
+    android:name="dev.bagja.gzmanager.LauncherJizeRibbon"
+    android:enabled="true"
+    android:exported="true"
+    android:icon="@drawable/launcher_black"
+    android:label="GZ Manager"
+    android:targetActivity="dev.bagja.gzmanager.MainActivity">
+    <intent-filter>
+        <action android:name="android.intent.action.MAIN" />
+        <category android:name="android.intent.category.LAUNCHER" />
+    </intent-filter>
+</activity-alias>
+
+<activity-alias
+    android:name="dev.bagja.gzmanager.LauncherJizeMetal"
+    android:enabled="false"
+    android:exported="true"
+    android:icon="@drawable/launcher_blue"
+    android:label="GZ Manager"
+    android:targetActivity="dev.bagja.gzmanager.MainActivity">
+    <intent-filter>
+        <action android:name="android.intent.action.MAIN" />
+        <category android:name="android.intent.category.LAUNCHER" />
+    </intent-filter>
+</activity-alias>
